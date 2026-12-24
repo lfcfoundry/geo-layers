@@ -13,7 +13,7 @@ Map layers and numbers for the United States: all 50 states, Washington DC and t
 
 ## Good to know
 
-- Voting districts are those of the 2020 Census redistricting files. Those files hold no voting districts for Oregon, California and Hawaii. California and Hawaii are drawn with the lines of 2010 from TIGER/Line 2012 instead, and Oregon is missing.
+- Voting districts are those of the 2020 Census redistricting files. Those files hold no voting districts for Oregon, California and Hawaii. California and Hawaii are drawn with the lines of 2010 from TIGER/Line 2012 instead. Oregon is a file of its own, `us-voting-districts-oregon.lfcg`, with the lines of 2018, because it is not from the Census and has its own license (see below).
 - 2020 people counts below the level of a whole state carry small random changes the Census makes to protect people. Homes are exact. The larger the area, the smaller the share of the change.
 - Survey numbers (`us-survey-`, `us-living-`) are estimates from answers collected over five years, 2020 to 2024, not a count of one day. Each comes with its 90 percent margin of error in a column ending in `_MOE`. When two places differ by less than their margins, the difference may be chance.
 - Hexagons of one size are not all equally large. To show people per area, divide by the `KM2` column.
@@ -28,5 +28,6 @@ Each file keeps the terms of its own source. No single license covers this repos
 
 - US Census Bureau: 2020 Census, Island Areas Census, TIGER/Line and cartographic boundary files, American Community Survey, County Business Patterns, Population Estimates and LEHD LODES 8. Public domain. The Census Bureau does not endorse this work.
 - Votes: MIT Election Data and Science Lab, County Presidential Election Returns 2000-2024 (CC0). In `us-votes-counties.lfcp`, 1,108 county results come from the results tables in English Wikipedia's articles on each state's presidential elections, where MIT's did not add up to the official state total. Wikipedia's text is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and these figures are credited to its contributors, not covered by MIT's CC0. State totals were checked against the Federal Election Commission.
+- Oregon voting districts (`us-voting-districts-oregon.lfcg`): lines of November 2018 collected from county election offices by Kevin Rancik and Steve Gerontakis, checked by the [Metric Geometry and Gerrymandering Group](https://github.com/mggg-states/OR-shapefiles) (MGGG). This file is under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/): credit MGGG, and share what you build from this map data under the same license. People and homes are from the 2020 Census. The other files are not covered by this license.
 - Rivers, lakes and disputed areas: Natural Earth, public domain.
 - Hexagons use the H3 grid by Uber (Apache 2.0).
