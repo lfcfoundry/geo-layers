@@ -8,11 +8,16 @@ Map layers and numbers for the United States: all 50 states, Washington DC and t
 - `.lfcp` files are numbers that fit one of the maps, or points: income, rent, age and more (`us-survey-`, `us-living-`), jobs and pay (`us-jobs-`), urban or rural (`us-urban-`), presidential votes by county 2000 to 2024 (`us-votes-`), people by year, commuting, census blocks as dots, and hexagons.
 - The census blocks of every state and territory are in [geo-blocks](https://github.com/lfcfoundry/geo-blocks).
 - `maps.json` lists every file with its exact size.
+- `sources.json` says for every file which data it was made from, with links, what was done to it, and its SHA-256 checksum.
 - `join/us-codes.json` lists old Census codes and what replaced them.
 
 ## Good to know
 
-- Oregon has no voting districts here, and the lines of California and Hawaii are from 2010. The Census has none newer.
+- Voting districts are those of the 2020 Census redistricting files. Those files hold no voting districts for Oregon, California and Hawaii. California and Hawaii are drawn with the lines of 2010 from TIGER/Line 2012 instead, and Oregon is missing.
+- 2020 people counts below the level of a whole state carry small random changes the Census makes to protect people. Homes are exact. The larger the area, the smaller the share of the change.
+- Survey numbers (`us-survey-`, `us-living-`) are estimates from answers collected over five years, 2020 to 2024, not a count of one day. Each comes with its 90 percent margin of error in a column ending in `_MOE`. When two places differ by less than their margins, the difference may be chance.
+- Hexagons of one size are not all equally large. To show people per area, divide by the `KM2` column.
+- Most outlines are the Census's simplified ones, made for drawing. For the size of a place use the `ALAND` and `AWATER` columns, not the outline.
 - Territories do not vote for president, so they are blank in the votes. Alaska is one piece, because it does not count votes by county-like area.
 - The survey numbers of Guam, the US Virgin Islands, American Samoa and the Northern Mariana Islands come from the 2020 Island Areas Census, with money in 2019 dollars.
 - The file layout is still a trial and can change.
