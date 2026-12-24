@@ -6,7 +6,7 @@ Map layers and numbers for the United States: all 50 states, Washington DC and t
 
 - `.lfcg` files are maps: states, counties, cities and towns, ZIP code areas, tracts, block groups, congressional and state districts, school districts, metro areas, voting districts, urban areas, tribal areas, main roads, rivers, lakes and all water in `us-water/`.
 - `.lfcp` files are numbers that fit one of the maps, or points: income, rent, age and more (`us-survey-`, `us-living-`), jobs and pay (`us-jobs-`), urban or rural (`us-urban-`), presidential votes by county 2000 to 2024 (`us-votes-`), people by year, commuting, census blocks as dots, and hexagons.
-- `us-blocks/` holds the census blocks of Texas and Pennsylvania. All other states and territories are in [geo-blocks](https://github.com/lfcfoundry/geo-blocks).
+- The census blocks of every state and territory are in [geo-blocks](https://github.com/lfcfoundry/geo-blocks).
 - `maps.json` lists every file with its exact size.
 - `join/us-codes.json` lists old Census codes and what replaced them.
 
