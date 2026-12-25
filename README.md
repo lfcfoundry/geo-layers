@@ -33,3 +33,4 @@ Each file keeps the terms of its own source. No single license covers this repos
 - Oregon voting districts (`us-voting-districts-oregon.lfcg`): lines of November 2018 collected from county election offices by Kevin Rancik and Steve Gerontakis, checked by the [Metric Geometry and Gerrymandering Group](https://github.com/mggg-states/OR-shapefiles) (MGGG). This file is under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/): credit MGGG, and share what you build from this map data under the same license. People and homes are from the 2020 Census. The other files are not covered by this license.
 - Rivers, lakes and disputed areas: Natural Earth, public domain.
 - Hexagons use the H3 grid by Uber (Apache 2.0).
+- New on 2026.12.25: `us-elevation.lfcp` (heights), `us-people-dots.lfcp` (ready-made dots) and `us-people-grid.lfcp` (people per cell, for heat maps). They are read by `geo-grid.js`, not by the outline reader.
