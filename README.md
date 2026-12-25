@@ -21,6 +21,7 @@ Map layers and numbers for the United States: all 50 states, Washington DC and t
 - Territories do not vote for president, so they are blank in the votes. Alaska is one piece, because it does not count votes by county-like area.
 - The survey numbers of Guam, the US Virgin Islands, American Samoa and the Northern Mariana Islands come from the 2020 Island Areas Census, with money in 2019 dollars.
 - The area maps and the water files were packed tighter on 2026.12.24: 398 MB in all, was 440 MB, with the same outlines and numbers. They need the LFCP-geo reader of 2026.12.24.1924 or later; an older reader stops with "damaged part".
+- The dots, the hexagons and the commuting files were packed tighter on 2026.12.25: 129 MB in all, was 174 MB, with the same values. They need the LFCP-geo reader of 2026.12.25.0110 or later; an older reader stops with "not a point layer" or "not a links file". Places come in another order than before, so match them by their code.
 - The file layout is still a trial and can change.
 
 ## Sources and their terms
