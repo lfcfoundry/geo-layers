@@ -34,3 +34,4 @@ Each file keeps the terms of its own source. No single license covers this repos
 - Rivers, lakes and disputed areas: Natural Earth, public domain.
 - Hexagons use the H3 grid by Uber (Apache 2.0).
 - New on 2026.12.25: `us-elevation.lfcp` (heights), `us-people-dots.lfcp` (ready-made dots) and `us-people-grid.lfcp` (people per cell, for heat maps). They are read by `geo-grid.js`, not by the outline reader.
+- Changed on 2026.12.25: in `us-people-dots.lfcp` every dot now stands at random inside its own census block, off water and land without homes. It and `us-people-grid.lfcp` leave out people in prisons, juvenile centers and military quarters (2,398,753). Same format, same reader.
